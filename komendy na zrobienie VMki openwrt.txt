@@ -1,0 +1,6 @@
+poradnik: https://www.youtube.com/watch?v=4Dxh6NGZPd0
+
+cd 'C:\Program Files\Oracle\Virtualbox'
+
+.\VBoxManage.exe convertfromraw "C:\temp\openwrt.img" "C:\temp\openwrt.vdi" --format VDI
+.\vboxmanage.exe modifyhd --resize 512 "C:\temp\openwrt.vdi"
